@@ -430,7 +430,7 @@ export default function App() {
             </p>
             <div className="acciones">
               <a className="boton" href={whatsappGeneral}>Enviar una foto por WhatsApp ↗</a>
-              <a className="enlace" href={`tel:+${telefono}`}>Prefiero llamar</a>
+              <a className="enlace" href={`tel:+${telefono}`}>Voy a llamar</a>
             </div>
           </div>
         </section>
